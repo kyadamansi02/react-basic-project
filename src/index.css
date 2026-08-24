@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -109,3 +110,19 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+=======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+#root {
+  min-height: 100vh;
+}
+>>>>>>> 1dff314f6f64466d8f518de90b60ed1846845342
